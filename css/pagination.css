@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Hind+Madurai:wght@500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Hind Madurai', sans-serif;
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    padding: 0px 10% 0px 10%;
+}
+
+.page-item{
+    font-size: 16px;
+    background-color: inherit;
+    border: 3px solid;
+    color: black;
+    padding: 7px 25px;
+    border-radius: 30px;
+    cursor: pointer;
+    margin:10px;
+}
+
+.page-link{
+    font-size: 20px;
+    font-weight: bolder;
+    background-color: white;
+    color: black;
+    margin-left:10px;
+    margin-right: 10px;
+    text-decoration: none;
+}
+
+.col-12{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.col-12 h1{
+        margin-bottom: 10px;
+}
+
+table{
+    border-collapse: collapse;
+    color: #3a3a3a;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+thead{
+    text-align: left;
+    border-bottom: 1px solid #757575;
+}
+
+th{
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+td{
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.table tbody tr a{
+    color: black;
+    font-weight: bold;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.description{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
